@@ -57,15 +57,28 @@ export default function ContactSection() {
         {/* Left copy + contact channels */}
         <div className="lg:col-span-5">
           <p className="text-xs uppercase tracking-[0.28em] text-brand-orange-deep font-bold">
-            Ready to transform your business?
+            Talk to an Expert
           </p>
-          <h2 className="mt-3 font-display font-black text-4xl md:text-5xl text-brand-charcoal leading-[1.05]">
-            Activate your{" "}
-            <span className="text-brand-orange">KiraFix™</span> journey.
+          <h2 className="mt-3 font-display font-black text-4xl md:text-5xl lg:text-6xl text-brand-charcoal leading-[1.05]">
+            One call.{" "}
+            <span className="text-brand-orange">One diagnosis.</span> A clearer path.
           </h2>
           <p className="mt-5 text-lg text-brand-graphite">
-            Book a discovery call with Seema Bassi and our Solutions Advisers. We'll unpack the pressing gaps in your organization &mdash; no pitch, no templates.
+            Book a 30-minute call with Seema Bassi and the KiraFix Solutions team. You&rsquo;ll leave with a named root cause, a shortlist of interventions, and an honest read on ROI &mdash; whether or not you engage us.
           </p>
+
+          <ul className="mt-6 space-y-2 text-brand-graphite">
+            {[
+              "No pitch deck &mdash; a working diagnostic conversation.",
+              "You&rsquo;ll see how AI can shorten your fix cycle by 40&ndash;60%.",
+              "Reply within 1 business day, direct from the founding team.",
+            ].map((t) => (
+              <li key={t} className="flex gap-2">
+                <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-orange shrink-0" />
+                <span dangerouslySetInnerHTML={{ __html: t }} />
+              </li>
+            ))}
+          </ul>
 
           <div className="mt-8 space-y-4">
             <ContactRow
@@ -121,7 +134,7 @@ export default function ContactSection() {
                   Message received.
                 </h3>
                 <p className="mt-3 text-brand-graphite max-w-md mx-auto">
-                  Thank you for reaching out to KiraFix Innovation Labs. Seema's team will be in touch within 1 business day.
+                  Thank you for reaching out to KiraFix Innovation Labs. Seema&rsquo;s team will be in touch within 1 business day.
                 </p>
                 <button
                   className="mt-6 inline-flex items-center gap-2 text-brand-orange font-semibold link-sweep"

@@ -7,9 +7,6 @@ import {
   Award,
 } from "lucide-react";
 
-const SERVICES_IMG =
-  "https://customer-assets.emergentagent.com/job_8987cec4-f228-411c-abcb-e4540a9f21de/artifacts/jde3593i_kirfix%20ver3.png";
-
 const SERVICES = [
   {
     n: "01",
@@ -104,22 +101,14 @@ export default function Services() {
           ))}
         </div>
 
-        {/* Poster */}
-        <div className="mt-16">
-          <p className="text-xs uppercase tracking-[0.28em] text-brand-orange-deep font-bold">
-            The KiraFix™ Framework
-          </p>
-          <h3 className="mt-3 font-display font-extrabold text-2xl md:text-3xl text-brand-charcoal max-w-2xl">
-            OD + Modern Learning + AI — one integrated approach.
-          </h3>
-          <div className="mt-8 rounded-3xl overflow-hidden border border-black/10 bg-white shadow-[0_40px_80px_-50px_rgba(20,20,30,0.35)]">
-            <img
-              src={SERVICES_IMG}
-              alt="KiraFix — Innovative Solutions Framework and Services"
-              data-testid="services-image"
-              className="w-full h-auto"
-            />
-          </div>
+        <div className="mt-14 text-center">
+          <a
+            href="#contact"
+            data-testid="services-cta"
+            className="inline-flex items-center gap-2 px-7 py-4 rounded-full bg-brand-charcoal text-white font-semibold hover:bg-brand-orange transition"
+          >
+            Not sure which fix you need? Get a free 30-min gap diagnosis &rarr;
+          </a>
         </div>
       </div>
     </section>

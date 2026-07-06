@@ -1,5 +1,6 @@
 import Nav from "@/components/kirafix/Nav";
 import Hero from "@/components/kirafix/Hero";
+import PainPoints from "@/components/kirafix/PainPoints";
 import TrustedBy from "@/components/kirafix/TrustedBy";
 import Concept from "@/components/kirafix/Concept";
 import Services from "@/components/kirafix/Services";
@@ -13,6 +14,7 @@ export default function KiraFixLanding() {
     <main data-testid="kirafix-landing" className="bg-white text-brand-charcoal">
       <Nav />
       <Hero />
+      <PainPoints />
       <TrustedBy />
       <Concept />
       <Services />

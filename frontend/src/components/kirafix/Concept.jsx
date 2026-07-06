@@ -45,11 +45,11 @@ export default function Concept() {
             The Concept
           </p>
           <h2 className="mt-3 font-display font-black text-4xl md:text-5xl lg:text-6xl text-brand-charcoal leading-[1.05]">
-            We help organizations close{" "}
-            <span className="text-brand-orange">business performance gaps</span> — with innovative solutions created with AI.
+            We don&rsquo;t sell training. We{" "}
+            <span className="text-brand-orange">close performance gaps</span> &mdash; measured in your P&amp;L.
           </h2>
           <p className="mt-6 text-lg text-brand-graphite">
-            <strong className="text-brand-charcoal">KiraFix Innovation Labs</strong> is not another training vendor. We conduct a 360° Organizational Gap Analysis to unravel the root cause, then architect incisive, Human&nbsp;+&nbsp;AI-enabled interventions — mostly digital, always modern — that your organization actually needs to perform.
+            <strong className="text-brand-charcoal">KiraFix Innovation Labs</strong> starts with a 360&deg; Organizational Gap Analysis to name the real root cause &mdash; capability, cultural, or systemic. Then we architect an incisive, Human&nbsp;+&nbsp;AI intervention (mostly digital, always modern) engineered to move the number in <strong className="text-brand-charcoal">one quarter, not one year</strong>.
           </p>
         </div>
 
