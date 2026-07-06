@@ -32,7 +32,7 @@ export default function PainPoints() {
     <section
       id="why-now"
       data-testid="painpoints-section"
-      className="py-20 md:py-24 bg-brand-charcoal text-white relative overflow-hidden"
+      className="pt-28 md:pt-36 pb-20 md:pb-24 bg-brand-charcoal text-white relative overflow-hidden"
     >
       <div
         className="absolute -top-32 left-1/2 -translate-x-1/2 w-[720px] h-[520px] rounded-full blur-3xl opacity-20"

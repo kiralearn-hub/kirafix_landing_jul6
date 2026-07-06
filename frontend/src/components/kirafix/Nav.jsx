@@ -25,8 +25,8 @@ export default function Nav() {
       data-testid="site-nav"
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-white/85 backdrop-blur-xl border-b border-black/5"
-          : "bg-transparent"
+          ? "bg-white/90 backdrop-blur-xl border-b border-black/5 shadow-sm"
+          : "bg-white/75 backdrop-blur-md border-b border-black/5"
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 md:px-10 h-16 md:h-20 flex items-center justify-between">

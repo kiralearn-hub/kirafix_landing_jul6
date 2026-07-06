@@ -1,7 +1,7 @@
 import { Puzzle, Lightbulb, TrendingUp, BrainCircuit, Target } from "lucide-react";
 
 const CONCEPT_IMG =
-  "https://customer-assets.emergentagent.com/job_8987cec4-f228-411c-abcb-e4540a9f21de/artifacts/713dw71d_KiraFix_Labs.jpeg";
+  "https://customer-assets.emergentagent.com/job_8987cec4-f228-411c-abcb-e4540a9f21de/artifacts/jde3593i_kirfix%20ver3.png";
 
 const PILLARS = [
   {

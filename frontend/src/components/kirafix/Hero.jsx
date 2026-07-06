@@ -1,14 +1,14 @@
 import { ArrowRight, Phone, Sparkles, TrendingDown } from "lucide-react";
 
 const LAUNCHING_KIRAFIX =
-  "https://customer-assets.emergentagent.com/job_8987cec4-f228-411c-abcb-e4540a9f21de/artifacts/jde3593i_kirfix%20ver3.png";
+  "https://customer-assets.emergentagent.com/job_8987cec4-f228-411c-abcb-e4540a9f21de/artifacts/713dw71d_KiraFix_Labs.jpeg";
 
 export default function Hero() {
   return (
     <section
       id="top"
       data-testid="hero-section"
-      className="relative overflow-hidden pt-32 md:pt-40 pb-16 md:pb-24"
+      className="relative overflow-hidden pt-20 md:pt-24 pb-16 md:pb-24"
     >
       <div className="absolute inset-0 bg-grid-fade opacity-70" aria-hidden />
       <div

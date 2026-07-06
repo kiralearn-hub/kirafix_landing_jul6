@@ -13,8 +13,8 @@ export default function KiraFixLanding() {
   return (
     <main data-testid="kirafix-landing" className="bg-white text-brand-charcoal">
       <Nav />
-      <Hero />
       <PainPoints />
+      <Hero />
       <TrustedBy />
       <Concept />
       <Services />
