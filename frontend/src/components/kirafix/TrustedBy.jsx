@@ -1,7 +1,5 @@
-import { useState } from "react";
-
-// Attempt to load public SVG logos first; gracefully fall back to a
-// professionally styled brand chip if the CDN blocks hotlinking.
+// Public brand tiles for the founder's global engagements — rendered as
+// professionally styled brand chips (typography-first) to avoid CDN hotlink issues.
 const LOGOS = [
   {
     name: "GE Capital",
@@ -39,33 +37,23 @@ const LOGOS = [
 ];
 
 function LogoTile({ item }) {
-  const [failed, setFailed] = useState(false);
   return (
     <div
       className="group flex items-center justify-center h-28 md:h-32 px-6 md:px-10 rounded-2xl bg-white border border-black/8 lift"
       data-testid={`trust-logo-${item.name.toLowerCase().replace(/\s+/g, "-")}`}
       title={item.name}
     >
-      {!failed ? (
-        <img
-          src={item.src}
-          alt={item.name}
-          onError={() => setFailed(true)}
-          className="max-h-12 md:max-h-14 max-w-[180px] object-contain grayscale opacity-75 group-hover:opacity-100 group-hover:grayscale-0 transition duration-500"
-        />
-      ) : (
-        <div className="flex flex-col items-center justify-center text-center">
-          <div
-            className={`${item.fontClass} text-2xl md:text-3xl leading-none tracking-tight text-brand-charcoal group-hover:text-brand-orange transition-colors duration-500`}
-          >
-            {item.display}
-          </div>
-          <div className="mt-2 text-[10px] uppercase tracking-[0.28em] text-brand-slate">
-            {item.sub}
-          </div>
-          <div className="mt-2 h-[3px] w-8 rounded-full bg-brand-orange/70 group-hover:w-14 transition-all" />
+      <div className="flex flex-col items-center justify-center text-center">
+        <div
+          className={`${item.fontClass} text-2xl md:text-3xl leading-none tracking-tight text-brand-charcoal group-hover:text-brand-orange transition-colors duration-500`}
+        >
+          {item.display}
         </div>
-      )}
+        <div className="mt-2 text-[10px] uppercase tracking-[0.28em] text-brand-slate">
+          {item.sub}
+        </div>
+        <div className="mt-2 h-[3px] w-8 rounded-full bg-brand-orange/70 group-hover:w-14 transition-all" />
+      </div>
     </div>
   );
 }
